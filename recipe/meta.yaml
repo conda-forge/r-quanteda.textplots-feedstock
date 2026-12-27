@@ -3,7 +3,7 @@
 
 package:
   name: r-quanteda.textplots
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b637b18fb1e0c6f19a47377eefa5265efe17a1be722102cf13f296cae74c2ae4
 
 build:
-  number: 0
+  number: 1
   # rttf2pt1 dependency not available on windows
   # Checking windows to see if it passes. Uncomment the line if it fails.
   # skip: true  # [win]
